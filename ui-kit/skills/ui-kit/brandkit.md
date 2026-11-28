@@ -39,6 +39,10 @@ Infer before touching tokens:
 | Existing assets | Logo, wordmark, primary hex, type stack — **extract first**, do not replace silently |
 | What to avoid   | AI-purple mesh, neon glow, fake luxury beige, inconsistent logo marks                |
 
+A polish request is not a brand reset. Preserve approved assets, accent, type and theme unless a
+brand change is explicitly authorized. Express product character through content hierarchy and
+appropriate existing tokens; keep status roles and component APIs independent of aesthetic taste.
+
 **Symbolic metaphor** (logo, icon, marketing) can inform accent hue and illustration direction. It does **not** justify breaking semantic tones or hand-rolling components.
 
 ## Token map (implementation)
