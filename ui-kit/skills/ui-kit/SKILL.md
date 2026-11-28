@@ -45,7 +45,8 @@ Fetch **every** matched document before generating code. Local files below are r
 | jargon, useRender, mergeProps, compound tree, item-*, ghost style, Container, barrel import                                               | [glossary.md](glossary.md)                                                                                                                                                                                                                                            |
 
 **Visual polish:** when the user wants to refine an existing UI, read [redesign.md](redesign.md)
-and [quality.md](quality.md). Apply the approved direction using the installed UI Kit version.
+and [quality.md](quality.md). Apply the approved direction using the installed UI Kit version. Do not install or migrate a
+non-UI-Kit project merely because the user asks for polish.
 AI Kit may provide a general polish brief, but is optional; this skill owns component and token
 implementation, not workflow orchestration. Do not require a PRD or a new brand for a small fix.
 

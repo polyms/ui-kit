@@ -116,8 +116,8 @@ Skip marketing-only diagnoses (hero zigzag, bento grids, parallax, logo walls) u
 
 - `John Doe`, `jane@example.com`, `Acme`, `Lorem ipsum`, `TODO` in shipped UI
 - Filler verbs: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- Round fake metrics (`99.99%`, `$100.00`) when real-looking data is easy
-- Prefer persona sample data: `Tifa Lockhart`, `tifa.lockhart@polyms.dev`, `47.2%`
+- Invented or substituted production metrics, identities or claims; preserve verified data.
+- Clearly labeled demo/sample data may be realistic, never passed off as production evidence.
 
 #### Code quality
 
@@ -144,7 +144,8 @@ screen and source. For a read-only request, report the mapping and stop before e
   and unchanged interactions. If capture or execution is unavailable, report it as unverified.
   Do not claim visual acceptance based only on source changes.
 
-Stop when the findings are resolved or when no justified change is needed. A full redesign
+Stop when the findings are resolved or when no justified change is needed. Run only applicable
+pre-flight checks; a missing required visual or functional check blocks acceptance. A full redesign
 or migration still follows the priority and preservation rules below.
 
 ## Fix priority
@@ -188,6 +189,7 @@ Get explicit approval before:
 
 | Situation                                           | Approach                                                                                            |
 | --------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Existing UI Kit screen needs a focused fix | **Targeted polish** — only affected checks |
 | IA, routes, and content are sound; UI is just dated | **Preserve** — steps 1–7 only                                                                       |
 | Broken mobile layout, no DS, ad-hoc everything      | Propose **Overhaul**; require approved visual direction, preserve content/IA                                               |
 | New screen in an existing app                       | **Greenfield screen** — [SKILL.md#skill-routing](SKILL.md#skill-routing) + [quality.md](quality.md) |

@@ -197,7 +197,7 @@ Avoid LLM-default patterns that fight this design system:
 - **No three identical feature cards** as the default pattern for in-app empty states or settings — vary layout or use a single focused empty state.
 - **No filler copy** — avoid "Seamless", "Elevate", "Next-Gen", "Revolutionize". Use concrete labels tied to the action.
 - **No generic demo names by default** — prefer realistic sample data (`Tifa Lockhart`, `tifa.lockhart@polyms.dev`, `47.2%`) over `John Doe` / `jane@example.com` unless the demo explicitly tests validation messages.
-- **No round fake metrics** — avoid `99.99%`, `$100.00`, `1,000,000 users` when believable uneven values are easy (`47.2%`, `$1,284.50`).
+- **No fabricated production metrics** — retain real values or omit unverified claims. Uneven values are fine in explicitly labeled demos, not a substitute for evidence.
 - **No placeholder sections** — `// TODO`, `Lorem ipsum` blocks, or skipped empty/loading/error states in shipped UI.
 
 ### Copy tells (product UI)
