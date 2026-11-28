@@ -142,6 +142,19 @@ One screen = one visual system. Do not mix ad-hoc Tailwind with library defaults
 
 - **One** brand accent via `primary-*` on a screen — see [brandkit.md](brandkit.md). Status stays `success` / `warning` / `danger`, not a second accent hue per section.
 
+### Content hierarchy and intentional details
+
+- Keep application chrome on semantic surfaces (`bg-body`, `bg-surface`, `border-line`,
+  `text-fg`, `text-muted`); reserve `primary` for meaningful emphasis and semantic tones for status.
+- Give the key task or data the strongest hierarchy. Use spacing, type scale and plain rows before
+  adding card wrappers. Use `.table` for tabular data; group related controls with `Toolbar`.
+- Preserve a recognizable product detail where it serves a function (e.g. a keyboard shortcut,
+  meaningful status mark, or data visualization); use the existing icon family and component
+  patterns. No decorative badge, invented metric or second token scale just to add character.
+- Use the supported component sizing and shape APIs. Do not override compound shells or reduce
+  focus visibility to achieve an aesthetic. Check light/dark modes supported by the app.
+- For a focused polish, fix demonstrated issues rather than systematically restyling sound UI.
+
 ## Lists and collections
 
 Do not default to a tall `divide-y` stack of `<div>`s when a library primitive fits. See the table above and [CSS utilities](css-utilities.md).
