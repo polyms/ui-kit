@@ -32,7 +32,7 @@ Read the codebase before editing:
 
 Declare one line before changing code:
 
-**"Redesign mode: \<preserve \| overhaul \| greenfield-screen> — migrating \<screen> to @polyms/ui-kit, \<density> density."**
+**"Redesign mode: \<preserve \| overhaul \| greenfield-screen> — \<refine existing UI Kit screen or authorized migration>, \<density> density."**
 
 ### 2. Detect mode
 
@@ -197,7 +197,7 @@ Get explicit approval before:
 
 Run after Fix. If any item fails, the redesign is not done.
 
-### Migration
+### Design-system integration (migration or affected existing controls)
 
 - [ ] `@polyms/ui-kit` installed; styles imported; `index.d.ts` checked for symbols used
 - [ ] Barrel imports only — no deep paths, no invented compound subcomponents
